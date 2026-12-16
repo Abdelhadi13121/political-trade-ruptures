@@ -1,0 +1,23 @@
+{'spec': 'Baseline', 'frz': np.float64(-1.4767693787268708), 'p25': np.float64(-0.3727004061958456), 'p26': np.float64(-0.062255164639681296), 'N': 953}
+{'spec': 'Quantities', 'frz': np.float64(-1.5699837466884872), 'p25': np.float64(-0.44155755390048235), 'p26': np.float64(-0.15641527040870096), 'p_frz': 0.011111111111111112, 'p_p25': np.float64(0.011235955056179775), 'p_p26': np.float64(0.2247191011235955), 'N': 952}
+{'spec': 'Pre-pandemic baseline', 'frz': np.float64(-1.5155199625711508), 'p25': np.float64(-0.47627124810461713), 'p26': np.float64(-0.14189630736617448), 'N': 952}
+{'spec': 'Regular = 75% of months', 'frz': np.float64(-1.4859809801653285), 'p25': np.float64(-0.4485779344224989), 'p26': np.float64(-0.13852702085814006), 'N': 584}
+{'spec': 'drop exporter BE', 'frz': np.float64(-1.4852726029893435), 'p25': np.float64(-0.37929435649565885), 'p26': np.float64(-0.0618368311746067), 'N': 953}
+{'spec': 'drop exporter DE', 'frz': np.float64(-1.5098179619195224), 'p25': np.float64(-0.39204196978532674), 'p26': np.float64(-0.10156252588716012), 'N': 953}
+{'spec': 'drop exporter FR', 'frz': np.float64(-1.4252640493732767), 'p25': np.float64(-0.38056692535561504), 'p26': np.float64(-0.04918237239941209), 'N': 953}
+{'spec': 'drop exporter IT', 'frz': np.float64(-1.4554089350202197), 'p25': np.float64(-0.325050394228752), 'p26': np.float64(-0.02207652131575303), 'N': 953}
+{'spec': 'drop exporter NL', 'frz': np.float64(-1.4885876101521165), 'p25': np.float64(-0.38084195052907654), 'p26': np.float64(-0.06499891667216902), 'N': 953}
+{'spec': 'drop exporter PL', 'frz': np.float64(-1.4881524772015042), 'p25': np.float64(-0.37823951274952755), 'p26': np.float64(-0.07055167561971178), 'N': 953}
+{'spec': 'drop exporter PT', 'frz': np.float64(-1.4665121252028905), 'p25': np.float64(-0.36852288408041084), 'p26': np.float64(-0.05008831811121701), 'N': 953}
+{'spec': 'drop destination AE', 'frz': np.float64(-1.4889441368209286), 'p25': np.float64(-0.37648291053678296), 'p26': np.float64(-0.07096883215035055), 'N': 953}
+{'spec': 'drop destination EG', 'frz': np.float64(-1.483765413311894), 'p25': np.float64(-0.37347358205796616), 'p26': np.float64(-0.05787336384514434), 'N': 953}
+{'spec': 'drop destination IL', 'frz': np.float64(-1.4749091716424663), 'p25': np.float64(-0.37252788205718934), 'p26': np.float64(-0.06566331960997478), 'N': 953}
+{'spec': 'drop destination JO', 'frz': np.float64(-1.4770801451996027), 'p25': np.float64(-0.3768113869380463), 'p26': np.float64(-0.06441794342307787), 'N': 953}
+{'spec': 'drop destination LY', 'frz': np.float64(-1.4772421101021318), 'p25': np.float64(-0.37449109186126966), 'p26': np.float64(-0.06462772816188926), 'N': 953}
+{'spec': 'drop destination MR', 'frz': np.float64(-1.475739677335834), 'p25': np.float64(-0.3700212455848531), 'p26': np.float64(-0.059515618316669086), 'N': 953}
+{'spec': 'drop destination NG', 'frz': np.float64(-1.4746481479122808), 'p25': np.float64(-0.3697652479819663), 'p26': np.float64(-0.0584800819377355), 'N': 953}
+{'spec': 'drop destination SA', 'frz': np.float64(-1.4738147256463223), 'p25': np.float64(-0.3897211051368788), 'p26': np.float64(-0.07451645184155356), 'N': 953}
+{'spec': 'drop destination SN', 'frz': np.float64(-1.4768950008456792), 'p25': np.float64(-0.3735996225089053), 'p26': np.float64(-0.06500433034553416), 'N': 953}
+{'spec': 'drop destination TN', 'frz': np.float64(-1.473928002752987), 'p25': np.float64(-0.3722056642001736), 'p26': np.float64(-0.060224181929026455), 'N': 953}
+{'spec': 'drop destination TR', 'frz': np.float64(-1.4718212063566702), 'p25': np.float64(-0.3493955168223946), 'p26': np.float64(-0.03423226692386334), 'N': 953}
+{'spec': 'drop destination ZA', 'frz': np.float64(-1.4723002781760102), 'p25': np.float64(-0.36728061062628875), 'p26': np.float64(-0.06045140997846066), 'N': 953}

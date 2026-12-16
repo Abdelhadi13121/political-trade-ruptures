@@ -1,0 +1,24 @@
+frz0: Spain-Algeria 35.9% | other pairs median 3.7%, p90 5.4%, max 7.9% | rank 1 of 90 from top
+exit25: Spain-Algeria 12.0% | other pairs median 5.4%, p90 7.8%, max 10.6% | rank 1 of 90 from top
+exit26: Spain-Algeria 13.2% | other pairs median 6.6%, p90 10.2%, max 15.4% | rank 3 of 90 from top
+Algeria as destination, other exporters exit26: {'BE_DZ': 5.4, 'DE_DZ': 14.0, 'ES_DZ': 13.2, 'FR_DZ': 8.2, 'IT_DZ': 6.7, 'NL_DZ': 10.7}
+Spain as exporter, other destinations exit26: {'ES_AE': 6.2, 'ES_DZ': 13.2, 'ES_EG': 8.6, 'ES_IL': 7.8, 'ES_JO': 7.7, 'ES_LY': 7.8, 'ES_MR': 6.0, 'ES_NG': 9.0, 'ES_SA': 7.3, 'ES_SN': 10.1, 'ES_TN': 5.6, 'ES_TR': 5.4, 'ES_ZA': 9.1}
+out-of-sample R2, forest predicting r_g_frz from pre-freeze characteristics: +0.348 (range +0.337 to +0.358)
+out-of-sample R2, forest predicting r_g_p25 from pre-freeze characteristics: +0.100 (range +0.090 to +0.108)
+out-of-sample R2, forest predicting r_g_p26 from pre-freeze characteristics: +0.042 (range +0.033 to +0.047)
+out-of-sample AUC, forest predicting exit25: 0.776
+out-of-sample AUC, forest predicting exit26: 0.732
+benchmark AUC for exit26, other exporters to Algeria (n=3080): 0.797
+importance for exit26: {'own_share': np.float64(0.127), 'hhi_dp': np.float64(0.107), 'n_suppliers_dp': np.float64(0.137), 'uv_disp_p': np.float64(0.103), 'luv_p': np.float64(0.097), 'lsize_cell': np.float64(0.123), 'regularity': np.float64(0.1), 'perishable': np.float64(0.002), 'lsize_p': np.float64(0.203)}
+                exit26    r25    r26    n
+regularity                               
+(0.499, 0.625]   0.181 -0.323 -0.073  249
+(0.625, 0.792]   0.153 -0.341  0.007  236
+(0.792, 0.917]   0.167 -0.589 -0.266  239
+(0.917, 1.0]     0.018 -0.240  0.087  226
+                  exit26    r25    r26    n
+lsize_cell                                 
+(2.434, 8.966]     0.181 -0.235  0.098  238
+(8.966, 10.169]    0.143 -0.348 -0.045  237
+(10.169, 11.458]   0.114 -0.523 -0.141  237
+(11.458, 16.521]   0.088 -0.392 -0.167  238

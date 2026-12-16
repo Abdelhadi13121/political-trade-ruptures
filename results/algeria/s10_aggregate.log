@@ -1,0 +1,28 @@
+
+=== main sample (955 products): 12168 pair-months, 104 pairs
+  anticip  coef  -0.09 (cluster se 0.06)  =>    -8% | placebo |coef|: median 0.10, max 0.75; permutation p = 0.583 (103 placebo pairs)
+  trans1   coef  -1.35 (cluster se 0.11)  =>   -74% | placebo |coef|: median 0.16, max 1.49; permutation p = 0.010 (103 placebo pairs)
+  freeze   coef  -3.09 (cluster se 0.07)  =>   -95% | placebo |coef|: median 0.12, max 0.91; permutation p = 0.010 (103 placebo pairs)
+  partial  coef  -2.60 (cluster se 0.11)  =>   -93% | placebo |coef|: median 0.14, max 0.91; permutation p = 0.010 (103 placebo pairs)
+  trans2   coef  -1.21 (cluster se 0.13)  =>   -70% | placebo |coef|: median 0.15, max 0.78; permutation p = 0.010 (103 placebo pairs)
+  post     coef  -0.35 (cluster se 0.11)  =>   -29% | placebo |coef|: median 0.12, max 0.64; permutation p = 0.107 (103 placebo pairs)
+  EVENT STUDY pre-period (2017-01..2021-02, ref Mar21-Feb22): mean coef -0.044, sd 0.132, range [-0.33, 0.36]
+    2017: mean -0.114
+    2018: mean -0.014
+    2019: mean +0.047
+    2020: mean -0.086
+    2022-03..05: [-0.3, -0.05, -0.04]
+    trough: {'period': '2023-06', 'coef': -3.9477841714493382, 'se': 0.08751890795277474}
+    2023-07..2023-12: mean coef -3.25
+    2024-01..2024-10: mean coef -2.66
+    2025-01..2025-06: mean coef -0.54
+    2025-07..2025-12: mean coef -0.47
+    2026-01..2026-09: mean coef -0.22
+
+=== all products excl. ch.27: 12168 pair-months, 104 pairs
+  anticip  coef  -0.19 (cluster se 0.07)  =>   -17% | placebo |coef|: median 0.14, max 0.72; permutation p = 0.388 (103 placebo pairs)
+  trans1   coef  -0.89 (cluster se 0.06)  =>   -59% | placebo |coef|: median 0.18, max 2.16; permutation p = 0.029 (103 placebo pairs)
+  freeze   coef  -2.20 (cluster se 0.05)  =>   -89% | placebo |coef|: median 0.12, max 1.39; permutation p = 0.010 (103 placebo pairs)
+  partial  coef  -1.31 (cluster se 0.10)  =>   -73% | placebo |coef|: median 0.17, max 1.18; permutation p = 0.010 (103 placebo pairs)
+  trans2   coef  -0.80 (cluster se 0.12)  =>   -55% | placebo |coef|: median 0.19, max 1.20; permutation p = 0.019 (103 placebo pairs)
+  post     coef  -0.08 (cluster se 0.15)  =>    -7% | placebo |coef|: median 0.18, max 1.07; permutation p = 0.777 (103 placebo pairs)

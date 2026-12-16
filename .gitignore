@@ -1,0 +1,6 @@
+data/
+output/
+comtrade_key.txt
+comtrade_key.txt.txt
+*_progress.txt
+__pycache__/

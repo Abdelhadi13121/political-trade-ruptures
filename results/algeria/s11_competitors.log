@@ -1,0 +1,57 @@
+C. SPAIN SHARE of EU-8 exports, products with Spanish presence before (value-weighted), by destination
+      pre0   pre   frz   p25   p26  chg_p25  chg_p26
+dest                                                
+AE     8.2   7.9   7.1   7.5   5.7     -0.4     -2.2
+DZ    22.8  22.3   2.7  16.0  19.8     -6.2     -2.5
+EG    14.0  13.6  12.5  13.4  11.8     -0.2     -1.8
+IL    11.3  11.6  10.8   9.6   9.1     -2.0     -2.5
+JO    14.3  16.5  14.0  12.8  13.3     -3.6     -3.2
+LY    22.4  16.5  14.7  13.1   9.9     -3.4     -6.7
+MR    32.1  28.7  20.6  24.0  21.9     -4.7     -6.8
+NG     6.3   9.2   8.2   7.8   6.8     -1.4     -2.4
+SA    10.8  13.0   9.8   8.3   8.4     -4.7     -4.6
+SN    12.3  14.2  12.3  11.1  12.3     -3.1     -1.9
+TN     8.4   9.7   8.3   8.9   7.9     -0.7     -1.7
+TR     8.6   9.9  10.6  12.2  11.7      2.3      1.7
+ZA     8.8   8.9   8.5   8.3   8.6     -0.6     -0.3
+  Algeria change 2026 vs before: -2.5 pts; other destinations: mean -2.7, sd 2.4, min -6.8 -> Algeria rank 6 of 13 from bottom
+  product-level change in Spanish share (2026 minus before), product fixed effects:
+              coef     se    p
+Coefficient                   
+dz           0.087  0.008  0.0
+sh_pre      -0.634  0.010  0.0
+dz:sh_pre   -0.093  0.025  0.0
+
+B. COMPETITORS (7 other exporters, own regular products): growth residual on Algeria x Spain pre-share, destination fixed effects
+  [all 7] r_g_pre0 : Algeria x Spain share = -0.149 (se 0.090, p=0.098); Spain share elsewhere = -0.169; n=67,987
+  [all 7] r_g_frz  : Algeria x Spain share = +0.441 (se 0.105, p=0.000); Spain share elsewhere = +0.072; n=67,987
+  [all 7] r_g_p25  : Algeria x Spain share = +0.304 (se 0.112, p=0.007); Spain share elsewhere = +0.089; n=67,987
+  [all 7] r_g_p26  : Algeria x Spain share = +0.085 (se 0.118, p=0.475); Spain share elsewhere = +0.086; n=67,987
+  [France excluded] r_g_pre0 : Algeria x Spain share = +0.151 (se 0.116, p=0.193); Spain share elsewhere = -0.150; n=55,887
+  [France excluded] r_g_frz  : Algeria x Spain share = +0.352 (se 0.132, p=0.008); Spain share elsewhere = +0.057; n=55,887
+  [France excluded] r_g_p25  : Algeria x Spain share = +0.270 (se 0.145, p=0.063); Spain share elsewhere = +0.068; n=55,887
+  [France excluded] r_g_p26  : Algeria x Spain share = +0.019 (se 0.156, p=0.904); Spain share elsewhere = +0.072; n=55,887
+  mean residual growth by Spain pre-share bin (0 = other destinations, 1 = Algeria):
+        r_g_frz       r_g_p25       r_g_p26      
+dz            0     1       0     1       0     1
+bin                                              
+0         -0.07 -0.07   -0.14 -0.24   -0.16 -0.37
+0-10%      0.01 -0.01    0.02 -0.04    0.03 -0.16
+10-30%     0.04  0.04    0.04  0.01    0.03 -0.20
+30-60%     0.02  0.10    0.01  0.03    0.00 -0.13
+60-100%    0.02  0.43    0.04  0.27    0.04 -0.08
+dz           0     1
+bin                 
+0         9492   226
+0-10%    39453  1482
+10-30%    9646   808
+30-60%    4024   381
+60-100%   2446   188
+
+D. PRICES: change in log unit value of competitors shipments (vs before), Algeria x Spain pre-share; exporter-product and destination fixed effects, weighted by pre-freeze value
+  frz: Algeria x Spain share = +0.081 (se 0.083, p=0.325); n=63,484
+       Algeria average (exporter-product FE): -0.032 (se 0.016)
+  p25: Algeria x Spain share = +0.258 (se 0.155, p=0.095); n=61,294
+       Algeria average (exporter-product FE): -0.001 (se 0.031)
+  p26: Algeria x Spain share = +0.167 (se 0.112, p=0.134); n=59,788
+       Algeria average (exporter-product FE): +0.003 (se 0.023)

@@ -1,0 +1,9 @@
+outcome,classification,gap,p
+return_any,recorded before results,0.212,9/56 = 0.161
+return_any,explicit lifting act (post hoc),0.394,1/56 = 0.018
+return_any,all 8: mean gap > 0 (sign-flip),0.112,0.141
+return_any,"pooled, recorded classes: state / informal",0.399 (0.014) / 0.042 (0.020),
+return_half,recorded before results,0.174,8/56 = 0.143
+return_half,explicit lifting act (post hoc),0.283,1/56 = 0.018
+return_half,all 8: mean gap > 0 (sign-flip),0.022,0.430
+return_half,"pooled, recorded classes: state / informal",0.267 (0.014) / -0.050 (0.019),

@@ -1,0 +1,44 @@
+pairs: 101
+  early  : ES->DZ own-incumbent ratio vs before = 1.13 | all pairs median 0.91 | residual after exporter+destination effects = +17% | rank 90 of 101 from bottom | residual sd across pairs 0.19
+  freeze : ES->DZ own-incumbent ratio vs before = 0.06 | all pairs median 1.05 | residual after exporter+destination effects = -90% | rank 1 of 101 from bottom | residual sd across pairs 0.29
+  after1 : ES->DZ own-incumbent ratio vs before = 0.77 | all pairs median 1.04 | residual after exporter+destination effects = -22% | rank 9 of 101 from bottom | residual sd across pairs 0.17
+  after2 : ES->DZ own-incumbent ratio vs before = 0.82 | all pairs median 1.03 | residual after exporter+destination effects = -5% | rank 37 of 101 from bottom | residual sd across pairs 0.21
+reporter  n_inc      before      freeze      after1      after2
+      BE    314  45705045.0  45694807.0  47915189.0  43033399.0
+      DE    734 118299699.0 114053949.0 120738243.0 107193175.0
+      ES    955 137408707.0   8168732.0 105778829.0 112648755.0
+      FR   1075 267741703.0 331359644.0 254265988.0 219561175.0
+      IT    638 107064135.0 131251479.0 165508677.0 132155310.0
+      NL    177  28140482.0  39942489.0  42292031.0  41685063.0
+      PL     84  34863101.0  22963536.0  27211460.0  22585719.0
+      PT     63  11614088.0  18645928.0  12745522.0  10536654.0
+Traceback (most recent call last):
+  File "/home/claude/q1/alg/code/s10_selection.py", line 23, in <module>
+    full=pd.read_parquet('alg/panel/phase_panel.parquet'); ch=pd.read_csv('alg/panel/product_characteristics.csv',dtype={'hs6':str}).set_index('hs6')
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/parquet.py", line 671, in read_parquet
+    return impl.read(
+           ~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/parquet.py", line 253, in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+                                          ~~~~~~~~~~~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<2 lines>...
+        mode="rb",
+        ^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/parquet.py", line 141, in _get_path_or_handle
+    handles = get_handle(
+        path_or_handle, mode, is_text=False, storage_options=storage_options
+    )
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/common.py", line 939, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'alg/panel/phase_panel.parquet'

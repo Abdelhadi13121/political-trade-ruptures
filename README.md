@@ -57,3 +57,7 @@ Code: MIT. Data: see the licences of Eurostat, CEPII and UN Comtrade.
 ## Results files
 
 `results/` holds the outputs behind the reported numbers (logs, JSON and CSV), so each number in the paper can be checked without re-running the code.
+
+## Version
+
+The manuscript submitted on 17 December 2026 corresponds to commit 8de880a of this repository.

@@ -1,6 +1,6 @@
-# When do political trade ruptures leave scars? Replication package
+# Do political trade ruptures leave scars? Replication package
 
-Code for: Benghalem, A., *When do political trade ruptures leave scars? Evidence from Algeria's freeze on Spain and seven other disputes* (submitted to *International Economics*, 2026).
+Code for: Benghalem, A., *Do political trade ruptures leave scars? Product-level recovery after Algeria's freeze on Spain and seven other disputes* (submitted to *Revista de Métodos Cuantitativos para la Economía y la Empresa*, 2026).
 
 All data are public. The repository holds code only; the download scripts fetch the data.
 
